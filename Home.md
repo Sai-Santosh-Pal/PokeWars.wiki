@@ -1,4 +1,3 @@
-Welcome to the PokeWars wiki!
-
-
-### Started Project On: 01-05-2023
+# **PokeWars**
+`🚀 Started Project On: 01-05-2023` `👨🏻‍💻 Maintainers: https://github.com/Sai-Santosh-Pal`
+***
