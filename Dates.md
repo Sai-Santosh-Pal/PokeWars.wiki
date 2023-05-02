@@ -5,5 +5,5 @@
 ### 02-05-2023 
 * Started working on filtering urls
 * Finished backend of scanning pokémon cards
-* Downloaded resources (i.e. cards images)
+* Downloaded resources (i.e. card images)
 
