@@ -7,3 +7,7 @@
 * Finished backend of scanning pokémon cards
 * Downloaded resources (i.e. card images)
 
+### 03-05-2023
+* Found bugs while scanning the cards
+* Solving them up
+
