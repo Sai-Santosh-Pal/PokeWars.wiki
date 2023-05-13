@@ -11,3 +11,10 @@
 * Found bugs while scanning the cards
 * Solving them up
 
+### 04-05-2023 - 12-05-2023
+* Ideated about solving latency and bugs
+
+### 13-05-2023
+* Solving scanning cards latency using caching method
+* Detecting cards is almost done
+
